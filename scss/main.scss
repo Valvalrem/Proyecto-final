@@ -14,3 +14,24 @@
     display: inline-block;       // Hace que la caja ocupe SOLO el ancho de lo que tiene adentro
     width: auto;                 // Le quita el comportamiento de estirarse al 90%
 }
+
+// 1. Variables
+@import 'abstract/variables';
+
+// 2. Estilos base globales
+body {
+  font-family: $fuente-principal;
+  margin: 0;
+  padding: 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+// 3. Estructuras y componentes
+@import 'layout/navbar';
+@import 'layout/reproductor';
+@import 'components/cards';
