@@ -1,0 +1,16 @@
+@use "abstract/variables";
+@use "layout/navbar";
+
+@import "layout/reproductor";
+
+.caja-reproductor {
+    background-color: #1a1a1a;  // El fondo oscuro
+    border: 2px solid #ff0000;  // El color del borde
+    padding: 1px;                // Achicamos el espacio interno (antes era 20px)
+    margin: 20px auto;            // Lo separa un poco de arriba/abajo y lo centra
+    border-radius: 30px;          // Bordes bien redondeados para que copien la forma del reproductor
+    
+    // ESTAS DOS LÍNEAS HACEN LA MAGIA:
+    display: inline-block;       // Hace que la caja ocupe SOLO el ancho de lo que tiene adentro
+    width: auto;                 // Le quita el comportamiento de estirarse al 90%
+}
