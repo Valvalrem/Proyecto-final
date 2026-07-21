@@ -410,4 +410,105 @@ img {
   display: block;
 }
 
+.footer-principal {
+  width: 100%;
+  clear: both;
+  margin-top: 50px;
+  padding: 20px;
+  text-align: right;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.contenedor-contacto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 75vh;
+  padding: 20px;
+}
+.contenedor-contacto .tarjeta-contacto {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 16px;
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+.contenedor-contacto .tarjeta-contacto h1 {
+  color: #ff0000;
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #ff0000;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+.contenedor-contacto .tarjeta-contacto p {
+  color: #ccc;
+  font-size: 1rem;
+  margin-bottom: 25px;
+}
+.contenedor-contacto .formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+.contenedor-contacto .formulario-contacto .campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.contenedor-contacto .formulario-contacto .campo label {
+  color: #fff;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.contenedor-contacto .formulario-contacto .campo input, .contenedor-contacto .formulario-contacto .campo textarea {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 8px;
+  padding: 12px;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.contenedor-contacto .formulario-contacto .campo input:focus, .contenedor-contacto .formulario-contacto .campo textarea:focus {
+  border-color: #ff0000;
+}
+.contenedor-contacto .formulario-contacto .campo textarea {
+  resize: vertical;
+}
+.contenedor-contacto .formulario-contacto .btn-enviar {
+  background-color: #ff0000;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.contenedor-contacto .formulario-contacto .btn-enviar:hover {
+  background-color: #b30000;
+}
+.contenedor-contacto .formulario-contacto .btn-enviar:active {
+  transform: scale(0.98);
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
 /*# sourceMappingURL=main.css.map */
