@@ -35,3 +35,13 @@ img {
 @import 'layout/navbar';
 @import 'layout/reproductor';
 @import 'components/cards';
+
+.footer-principal {
+  width: 100%;
+  clear: both;
+  margin-top: 50px;
+  padding: 20px;
+  text-align: right; // <-- Envía el texto e icono a la derecha
+  font-size: 0.9rem;
+  color: #666;
+}
