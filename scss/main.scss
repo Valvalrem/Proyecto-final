@@ -150,3 +150,26 @@ body {
   margin: 0;
   padding: 0;
 }
+
+/* Logo en esquina superior derecha */
+.header {
+    position: relative;
+}
+
+.header__logo-container {
+    position: absolute;
+    top: -20px;
+    right: -18px;
+    z-index: 100;
+}
+
+.header__logo {
+    height: 90px; /* Ajusta la altura según qué tan grande lo quieras */
+    width: auto;
+    display: block;
+    transition: transform 0.2s ease;
+
+    &:hover {
+        transform: scale(1.05);
+    }
+}
